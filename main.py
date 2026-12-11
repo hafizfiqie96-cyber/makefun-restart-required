@@ -2,8 +2,8 @@
 import os
 
 LINE = (
-    "Restart required: we waited until you had 40 unsaved tabs and a doc named final_v7_REAL, then picked now. "
-    "[Restart] [Remind me in 10 min, mid-sentence]"
+    "Restart required: we waited until you had 40 unsaved tabs and final_v7_REAL.docx open, then picked now. "
+    "[Restart now] [Ask again in 10 min, mid-sentence]"
 )
 
 
